@@ -1,0 +1,11 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "fontend.app.web\\fontend.app.web.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

@@ -1,0 +1,52 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "App", "App", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Lib", "Lib", "{89A132DF-A973-49EE-9309-B605B8211995}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "FontEnd", "FontEnd", "{11926038-3ED5-43DD-B908-E16CC2F13F3B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "BackEnd", "BackEnd", "{77C2A82F-B0BA-4814-9D67-5FBA9037FCA7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "fontend.app.web", "fontend.app.web\fontend.app.web.csproj", "{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "backend.data", "backend.data\backend.data.csproj", "{19CBD053-6B67-41F3-AA3C-C01EC8A83E6F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "backend.app.web", "backend.app.web\backend.app.web.csproj", "{9836D481-F099-4ADA-A4CC-D5C3798913F6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{19CBD053-6B67-41F3-AA3C-C01EC8A83E6F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{19CBD053-6B67-41F3-AA3C-C01EC8A83E6F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{19CBD053-6B67-41F3-AA3C-C01EC8A83E6F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{19CBD053-6B67-41F3-AA3C-C01EC8A83E6F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9836D481-F099-4ADA-A4CC-D5C3798913F6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9836D481-F099-4ADA-A4CC-D5C3798913F6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9836D481-F099-4ADA-A4CC-D5C3798913F6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9836D481-F099-4ADA-A4CC-D5C3798913F6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{11926038-3ED5-43DD-B908-E16CC2F13F3B} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{77C2A82F-B0BA-4814-9D67-5FBA9037FCA7} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9} = {11926038-3ED5-43DD-B908-E16CC2F13F3B}
+		{19CBD053-6B67-41F3-AA3C-C01EC8A83E6F} = {89A132DF-A973-49EE-9309-B605B8211995}
+		{9836D481-F099-4ADA-A4CC-D5C3798913F6} = {77C2A82F-B0BA-4814-9D67-5FBA9037FCA7}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {20DD60F3-3BAF-4B04-8819-295B576AF17A}
+	EndGlobalSection
+EndGlobal

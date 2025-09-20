@@ -1,0 +1,13 @@
+C:\Users\Razer\source\repos\Web_DoNoiThat\backend.data\bin\Debug\net6.0\backend.data.deps.json
+C:\Users\Razer\source\repos\Web_DoNoiThat\backend.data\bin\Debug\net6.0\backend.data.dll
+C:\Users\Razer\source\repos\Web_DoNoiThat\backend.data\bin\Debug\net6.0\backend.data.pdb
+C:\Users\Razer\source\repos\Web_DoNoiThat\backend.data\obj\Debug\net6.0\backend.data.csproj.AssemblyReference.cache
+C:\Users\Razer\source\repos\Web_DoNoiThat\backend.data\obj\Debug\net6.0\backend.data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Razer\source\repos\Web_DoNoiThat\backend.data\obj\Debug\net6.0\backend.data.AssemblyInfoInputs.cache
+C:\Users\Razer\source\repos\Web_DoNoiThat\backend.data\obj\Debug\net6.0\backend.data.AssemblyInfo.cs
+C:\Users\Razer\source\repos\Web_DoNoiThat\backend.data\obj\Debug\net6.0\backend.data.csproj.CoreCompileInputs.cache
+C:\Users\Razer\source\repos\Web_DoNoiThat\backend.data\obj\Debug\net6.0\backend.data.dll
+C:\Users\Razer\source\repos\Web_DoNoiThat\backend.data\obj\Debug\net6.0\refint\backend.data.dll
+C:\Users\Razer\source\repos\Web_DoNoiThat\backend.data\obj\Debug\net6.0\backend.data.pdb
+C:\Users\Razer\source\repos\Web_DoNoiThat\backend.data\obj\Debug\net6.0\ref\backend.data.dll
+C:\Users\Razer\source\repos\Web_DoNoiThat\backend.data\obj\Debug\net6.0\backend.data.sourcelink.json

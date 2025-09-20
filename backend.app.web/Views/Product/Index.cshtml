@@ -1,0 +1,11 @@
+﻿@using CRM.data
+@model List<vw_Product>
+
+<h2>Danh sách sản phẩm</h2>
+
+<ul>
+    @foreach (var item in Model)
+    {
+        <li>@item.name</li>
+    }
+</ul>
