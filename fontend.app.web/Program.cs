@@ -1,13 +1,18 @@
 ﻿using core.Services;
 using csdl.web.Services;
+using csdl.web.Extensions;
 
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();
 
-// Đang ky service 
-builder.Services.AddTransient<ProductService_I, ProductService>();
+//// Đang ky service 
+//builder.Services.AddTransient<ProductService_I, ProductService>();
+//builder.Services.AddTransient<Product_CatService_I, Product_CatService>();
+
+// Đăng ký service riêng trong file extension
+builder.Services.AddMyServices();
 
 // Neu co session
 builder.Services.AddDistributedMemoryCache();

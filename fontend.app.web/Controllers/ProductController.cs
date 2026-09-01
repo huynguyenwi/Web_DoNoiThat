@@ -45,30 +45,19 @@ namespace huy.Controllers
             return PartialView("ProductDetail", info);
         }
 
-        [HttpGet]
-        //[Route("~/Product/ListProducts")]
-        [Route("~/ListProducts")]
-        public async Task<IActionResult> ListProducts()
-        {
-            return View("ListProducts");
-        }
+       
 
+
+
+      
 
 
         [HttpGet]
-        public async Task<PartialViewResult> Index()
+        [Route("~/Product/List")]
+        public async Task<IActionResult> ListProduct(int start = 1, string search = "", Guid? cateid = null, int orderby = 1, string tag = "")
         {
-            Product_Filter Filter = new Product_Filter();
+            int length = 9;
 
-            return PartialView("Index", Filter);
-
-        }
-
-
-        [HttpGet]
-        [Route("~/Product")]
-        public async Task<IActionResult> ListProduct(int start = 1, int length = 20, string search = "", Guid? cateid = null, int orderby = 1, string tag = "")
-        {
             var filter = new Product_SearchModel()
             {
                 offset = start,
@@ -103,6 +92,34 @@ namespace huy.Controllers
 
             return View("Index", model);
         }
+
+
+        [HttpGet]
+        [Route("~/product/get-list")]
+        public async Task<IActionResult> GetList(string search, Guid? cateid, int start = 1, int orderby = 1, string tag = "")
+        {
+            int length = 9;
+
+            var model = new HomeModel();
+            var filter = new Product_SearchModel() { offset = start, limit = length, search = search ?? "",  cateid = cateid, orderby = orderby, tagId = tag };
+            model.arrProductsHome = await _ProductService.GetAllProduct(filter);
+            var recordsTotal = await _ProductService.CountViewAll(filter);
+            if (recordsTotal > 0)
+            {
+                int count = (int)recordsTotal;
+                int rowStart = ((start - 1) * length) + 1;
+                int rowEnd = start * length;
+                PagingModel paging = new PagingModel(start, length, search, count, rowStart, rowEnd);
+                ViewBag.PagingModel = paging;
+            }
+            ViewBag.orderby = orderby;
+            ViewBag.length = length;
+            ViewBag.cateid = cateid;
+            ViewBag.start = start;
+            ViewBag.search = search ?? "";
+            return PartialView("ListProducts", model);
+        }
+
 
     }
 }

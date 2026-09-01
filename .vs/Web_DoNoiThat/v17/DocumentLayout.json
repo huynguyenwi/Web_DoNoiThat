@@ -3,84 +3,152 @@
   "WorkspaceRootPath": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\fontend.app.web\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|solutionrelative:fontend.app.web\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\fontend.app.web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|solutionrelative:fontend.app.web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\fontend.app.web\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|solutionrelative:fontend.app.web\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\fontend.app.web\\services\\repos\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|solutionrelative:fontend.app.web\\services\\repos\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\fontend.app.web\\views\\product\\listproducts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|solutionrelative:fontend.app.web\\views\\product\\listproducts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{19CBD053-6B67-41F3-AA3C-C01EC8A83E6F}|backend.data\\backend.data.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\backend.data\\categories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{19CBD053-6B67-41F3-AA3C-C01EC8A83E6F}|backend.data\\backend.data.csproj|solutionrelative:backend.data\\categories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\fontend.app.web\\services\\repos\\productservice_i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|solutionrelative:fontend.app.web\\services\\repos\\productservice_i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\fontend.app.web\\services\\repos\\product_catservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|solutionrelative:fontend.app.web\\services\\repos\\product_catservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\fontend.app.web\\services\\repos\\product_catservice_i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|solutionrelative:fontend.app.web\\services\\repos\\product_catservice_i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{19CBD053-6B67-41F3-AA3C-C01EC8A83E6F}|backend.data\\backend.data.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\backend.data\\resultmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{19CBD053-6B67-41F3-AA3C-C01EC8A83E6F}|backend.data\\backend.data.csproj|solutionrelative:backend.data\\resultmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{19CBD053-6B67-41F3-AA3C-C01EC8A83E6F}|backend.data\\backend.data.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\backend.data\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{19CBD053-6B67-41F3-AA3C-C01EC8A83E6F}|backend.data\\backend.data.csproj|solutionrelative:backend.data\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\fontend.app.web\\views\\shared\\_rootdonoithat.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|solutionrelative:fontend.app.web\\views\\shared\\_rootdonoithat.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\fontend.app.web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|solutionrelative:fontend.app.web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\fontend.app.web\\views\\product\\productdetail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|solutionrelative:fontend.app.web\\views\\product\\productdetail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{19CBD053-6B67-41F3-AA3C-C01EC8A83E6F}|backend.data\\backend.data.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\backend.data\\model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19CBD053-6B67-41F3-AA3C-C01EC8A83E6F}|backend.data\\backend.data.csproj|solutionrelative:backend.data\\model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{19CBD053-6B67-41F3-AA3C-C01EC8A83E6F}|backend.data\\backend.data.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\backend.data\\productmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{19CBD053-6B67-41F3-AA3C-C01EC8A83E6F}|backend.data\\backend.data.csproj|solutionrelative:backend.data\\productmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\fontend.app.web\\views\\shared\\_header.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|solutionrelative:fontend.app.web\\views\\shared\\_header.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\fontend.app.web\\views\\shared\\_footer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|solutionrelative:fontend.app.web\\views\\shared\\_footer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{19CBD053-6B67-41F3-AA3C-C01EC8A83E6F}|backend.data\\backend.data.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\backend.data\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19CBD053-6B67-41F3-AA3C-C01EC8A83E6F}|backend.data\\backend.data.csproj|solutionrelative:backend.data\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{19CBD053-6B67-41F3-AA3C-C01EC8A83E6F}|backend.data\\backend.data.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\backend.data\\pagingmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{19CBD053-6B67-41F3-AA3C-C01EC8A83E6F}|backend.data\\backend.data.csproj|solutionrelative:backend.data\\pagingmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9836D481-F099-4ADA-A4CC-D5C3798913F6}|backend.app.web\\backend.app.web.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\backend.app.web\\services\\repos\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9836D481-F099-4ADA-A4CC-D5C3798913F6}|backend.app.web\\backend.app.web.csproj|solutionrelative:backend.app.web\\services\\repos\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{19CBD053-6B67-41F3-AA3C-C01EC8A83E6F}|backend.data\\backend.data.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\backend.data\\categories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19CBD053-6B67-41F3-AA3C-C01EC8A83E6F}|backend.data\\backend.data.csproj|solutionrelative:backend.data\\categories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\fontend.app.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|solutionrelative:fontend.app.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\fontend.app.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|solutionrelative:fontend.app.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\fontend.app.web\\servicecollectionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|solutionrelative:fontend.app.web\\servicecollectionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\fontend.app.web\\services\\repos\\productservice_i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|solutionrelative:fontend.app.web\\services\\repos\\productservice_i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\fontend.app.web\\services\\repos\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|solutionrelative:fontend.app.web\\services\\repos\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\fontend.app.web\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|solutionrelative:fontend.app.web\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\fontend.app.web\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|solutionrelative:fontend.app.web\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\fontend.app.web\\services\\repos\\product_catservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|solutionrelative:fontend.app.web\\services\\repos\\product_catservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\fontend.app.web\\services\\db\\huyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|solutionrelative:fontend.app.web\\services\\db\\huyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\fontend.app.web\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|solutionrelative:fontend.app.web\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19CBD053-6B67-41F3-AA3C-C01EC8A83E6F}|backend.data\\backend.data.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\backend.data\\resultmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19CBD053-6B67-41F3-AA3C-C01EC8A83E6F}|backend.data\\backend.data.csproj|solutionrelative:backend.data\\resultmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\fontend.app.web\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|solutionrelative:fontend.app.web\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\fontend.app.web\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|solutionrelative:fontend.app.web\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\fontend.app.web\\views\\product\\listproducts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|solutionrelative:fontend.app.web\\views\\product\\listproducts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\fontend.app.web\\views\\product\\productdetail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|solutionrelative:fontend.app.web\\views\\product\\productdetail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\fontend.app.web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|solutionrelative:fontend.app.web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19CBD053-6B67-41F3-AA3C-C01EC8A83E6F}|backend.data\\backend.data.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\backend.data\\backend.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{19CBD053-6B67-41F3-AA3C-C01EC8A83E6F}|backend.data\\backend.data.csproj|solutionrelative:backend.data\\backend.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\fontend.app.web\\views\\shared\\_rootdonoithat.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|solutionrelative:fontend.app.web\\views\\shared\\_rootdonoithat.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\fontend.app.web\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|solutionrelative:fontend.app.web\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\fontend.app.web\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|solutionrelative:fontend.app.web\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\fontend.app.web\\views\\shared\\_buttontop.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|solutionrelative:fontend.app.web\\views\\shared\\_buttontop.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\fontend.app.web\\views\\shared\\_header.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|solutionrelative:fontend.app.web\\views\\shared\\_header.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\fontend.app.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|solutionrelative:fontend.app.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\fontend.app.web\\controllers\\product_catcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|solutionrelative:fontend.app.web\\controllers\\product_catcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\fontend.app.web\\views\\shared\\_pagingfe.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|solutionrelative:fontend.app.web\\views\\shared\\_pagingfe.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\fontend.app.web\\views\\shared\\_footer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|solutionrelative:fontend.app.web\\views\\shared\\_footer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\fontend.app.web\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|solutionrelative:fontend.app.web\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9836D481-F099-4ADA-A4CC-D5C3798913F6}|backend.app.web\\backend.app.web.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\backend.app.web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{9836D481-F099-4ADA-A4CC-D5C3798913F6}|backend.app.web\\backend.app.web.csproj|solutionrelative:backend.app.web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\fontend.app.web\\services\\repos\\product_catservice_i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|solutionrelative:fontend.app.web\\services\\repos\\product_catservice_i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\fontend.app.web\\views\\publication_cat\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0D6C10C-56E3-408E-86B7-DA2AD26B8BB9}|fontend.app.web\\fontend.app.web.csproj|solutionrelative:fontend.app.web\\views\\publication_cat\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9836D481-F099-4ADA-A4CC-D5C3798913F6}|backend.app.web\\backend.app.web.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\backend.app.web\\services\\repos\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9836D481-F099-4ADA-A4CC-D5C3798913F6}|backend.app.web\\backend.app.web.csproj|solutionrelative:backend.app.web\\services\\repos\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9836D481-F099-4ADA-A4CC-D5C3798913F6}|backend.app.web\\backend.app.web.csproj|c:\\users\\razer\\source\\repos\\web_donoithat\\backend.app.web\\services\\repos\\productservice_i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -102,99 +170,98 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 11,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 23,
               "Title": "_RootDoNoiThat.cshtml",
               "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Views\\Shared\\_RootDoNoiThat.cshtml",
               "RelativeDocumentMoniker": "fontend.app.web\\Views\\Shared\\_RootDoNoiThat.cshtml",
               "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Views\\Shared\\_RootDoNoiThat.cshtml",
               "RelativeToolTip": "fontend.app.web\\Views\\Shared\\_RootDoNoiThat.cshtml",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAAAEoAAAA2AAAAAAAAAA==",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACYAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-09-02T11:41:40.151Z",
               "IsPinned": true
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 19,
               "Title": "ListProducts.cshtml",
               "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Views\\Product\\ListProducts.cshtml",
               "RelativeDocumentMoniker": "fontend.app.web\\Views\\Product\\ListProducts.cshtml",
               "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Views\\Product\\ListProducts.cshtml",
               "RelativeToolTip": "fontend.app.web\\Views\\Product\\ListProducts.cshtml",
-              "ViewState": "AgIAAPUBAAAAAAAAAAAAAEUHAAAHAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcDAAADAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-09-02T15:27:52.495Z",
               "IsPinned": true
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "Product.cs",
-              "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\backend.data\\Product.cs",
-              "RelativeDocumentMoniker": "backend.data\\Product.cs",
-              "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\backend.data\\Product.cs",
-              "RelativeToolTip": "backend.data\\Product.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-05T13:40:27.179Z",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "fontend.app.web\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "fontend.app.web\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-02T12:47:22.358Z",
               "IsPinned": true
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 11,
               "Title": "ProductController.cs",
               "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Controllers\\ProductController.cs",
               "RelativeDocumentMoniker": "fontend.app.web\\Controllers\\ProductController.cs",
               "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Controllers\\ProductController.cs",
               "RelativeToolTip": "fontend.app.web\\Controllers\\ProductController.cs",
-              "ViewState": "AgIAAEgAAAAAAAAAAAAowFEAAABEAAAAAAAAAA==",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAxwBAAAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-02T12:47:42.422Z",
               "IsPinned": true
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 10,
               "Title": "ProductService.cs",
               "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Services\\Repos\\ProductService.cs",
               "RelativeDocumentMoniker": "fontend.app.web\\Services\\Repos\\ProductService.cs",
               "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Services\\Repos\\ProductService.cs",
               "RelativeToolTip": "fontend.app.web\\Services\\Repos\\ProductService.cs",
-              "ViewState": "AgIAAOkAAAAAAAAAAAApwKsAAAAyAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-02T10:29:39.535Z",
               "IsPinned": true
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 9,
               "Title": "ProductService_I.cs",
               "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Services\\Repos\\ProductService_I.cs",
               "RelativeDocumentMoniker": "fontend.app.web\\Services\\Repos\\ProductService_I.cs",
               "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Services\\Repos\\ProductService_I.cs",
               "RelativeToolTip": "fontend.app.web\\Services\\Repos\\ProductService_I.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA8AAAArAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-02T10:29:40.242Z",
               "IsPinned": true
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 21,
               "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Views\\Product\\Index.cshtml",
-              "RelativeDocumentMoniker": "fontend.app.web\\Views\\Product\\Index.cshtml",
-              "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Views\\Product\\Index.cshtml",
-              "RelativeToolTip": "fontend.app.web\\Views\\Product\\Index.cshtml",
-              "ViewState": "AgIAAIYFAAAAAAAAAAAowLgFAAAzAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "fontend.app.web\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "fontend.app.web\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHsAAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-02T12:47:22.358Z",
-              "IsPinned": true,
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-07T13:37:36.216Z",
+              "IsPinned": true
             },
             {
               "$type": "Bookmark",
@@ -210,39 +277,40 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Product_CatService_I.cs",
-              "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Services\\Repos\\Product_CatService_I.cs",
-              "RelativeDocumentMoniker": "fontend.app.web\\Services\\Repos\\Product_CatService_I.cs",
-              "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Services\\Repos\\Product_CatService_I.cs",
-              "RelativeToolTip": "fontend.app.web\\Services\\Repos\\Product_CatService_I.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAgAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "ProductModel.cs",
+              "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\backend.data\\ProductModel.cs",
+              "RelativeDocumentMoniker": "backend.data\\ProductModel.cs",
+              "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\backend.data\\ProductModel.cs",
+              "RelativeToolTip": "backend.data\\ProductModel.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAADwvzwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-17T15:33:05.576Z"
+              "WhenOpened": "2025-09-07T13:56:42.478Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Product_CatService.cs",
-              "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Services\\Repos\\Product_CatService.cs",
-              "RelativeDocumentMoniker": "fontend.app.web\\Services\\Repos\\Product_CatService.cs",
-              "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Services\\Repos\\Product_CatService.cs",
-              "RelativeToolTip": "fontend.app.web\\Services\\Repos\\Product_CatService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAARAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "fontend.app.web\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "fontend.app.web\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-17T15:49:54.587Z"
+              "WhenOpened": "2025-09-02T10:29:42.274Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Views\\Home\\Index.cshtml",
-              "RelativeDocumentMoniker": "fontend.app.web\\Views\\Home\\Index.cshtml",
-              "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Views\\Home\\Index.cshtml",
-              "RelativeToolTip": "fontend.app.web\\Views\\Home\\Index.cshtml",
-              "ViewState": "AgIAAN0AAAAAAAAAAAAAAAEAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-07T13:37:36.216Z"
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Program.cs",
+              "RelativeDocumentMoniker": "fontend.app.web\\Program.cs",
+              "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Program.cs",
+              "RelativeToolTip": "fontend.app.web\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T09:20:21.059Z"
             },
             {
               "$type": "Document",
@@ -258,103 +326,67 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "ResultModel.cs",
-              "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\backend.data\\ResultModel.cs",
-              "RelativeDocumentMoniker": "backend.data\\ResultModel.cs",
-              "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\backend.data\\ResultModel.cs",
-              "RelativeToolTip": "backend.data\\ResultModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-06T15:41:39.989Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "HomeController.cs",
-              "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Controllers\\HomeController.cs",
-              "RelativeDocumentMoniker": "fontend.app.web\\Controllers\\HomeController.cs",
-              "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Controllers\\HomeController.cs",
-              "RelativeToolTip": "fontend.app.web\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-02T10:29:42.274Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "ProductDetail.cshtml",
-              "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Views\\Product\\ProductDetail.cshtml",
-              "RelativeDocumentMoniker": "fontend.app.web\\Views\\Product\\ProductDetail.cshtml",
-              "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Views\\Product\\ProductDetail.cshtml",
-              "RelativeToolTip": "fontend.app.web\\Views\\Product\\ProductDetail.cshtml",
-              "ViewState": "AgIAAJ0CAAAAAAAAAAAAAMwCAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-02T11:42:34.65Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "_Header.cshtml",
-              "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Views\\Shared\\_Header.cshtml",
-              "RelativeDocumentMoniker": "fontend.app.web\\Views\\Shared\\_Header.cshtml",
-              "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Views\\Shared\\_Header.cshtml",
-              "RelativeToolTip": "fontend.app.web\\Views\\Shared\\_Header.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAmAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-02T12:52:20.95Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "_Footer.cshtml",
-              "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Views\\Shared\\_Footer.cshtml",
-              "RelativeDocumentMoniker": "fontend.app.web\\Views\\Shared\\_Footer.cshtml",
-              "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Views\\Shared\\_Footer.cshtml",
-              "RelativeToolTip": "fontend.app.web\\Views\\Shared\\_Footer.cshtml",
-              "ViewState": "AgIAAMUAAAAAAAAAAAAAABkBAAADAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-02T12:57:46.923Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "ProductModel.cs",
-              "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\backend.data\\ProductModel.cs",
-              "RelativeDocumentMoniker": "backend.data\\ProductModel.cs",
-              "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\backend.data\\ProductModel.cs",
-              "RelativeToolTip": "backend.data\\ProductModel.cs",
-              "ViewState": "AgIAAB8AAAAAAAAAAAAQwDIAAAAZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-07T13:56:42.478Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 4,
               "Title": "PagingModel.cs",
               "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\backend.data\\PagingModel.cs",
               "RelativeDocumentMoniker": "backend.data\\PagingModel.cs",
               "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\backend.data\\PagingModel.cs",
               "RelativeToolTip": "backend.data\\PagingModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAqwBYAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-05T14:04:13.657Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "ProductService.cs",
-              "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\backend.app.web\\Services\\Repos\\ProductService.cs",
-              "RelativeDocumentMoniker": "backend.app.web\\Services\\Repos\\ProductService.cs",
-              "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\backend.app.web\\Services\\Repos\\ProductService.cs",
-              "RelativeToolTip": "backend.app.web\\Services\\Repos\\ProductService.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAAAewB4AAAA4AAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\backend.data\\Product.cs",
+              "RelativeDocumentMoniker": "backend.data\\Product.cs",
+              "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\backend.data\\Product.cs",
+              "RelativeToolTip": "backend.data\\Product.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAA7wG8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-06T15:43:27.861Z"
+              "WhenOpened": "2025-09-05T13:40:27.179Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 1,
+              "Title": "Model.cs",
+              "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\backend.data\\Model.cs",
+              "RelativeDocumentMoniker": "backend.data\\Model.cs",
+              "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\backend.data\\Model.cs",
+              "RelativeToolTip": "backend.data\\Model.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T15:49:40.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\appsettings.json",
+              "RelativeDocumentMoniker": "fontend.app.web\\appsettings.json",
+              "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\appsettings.json",
+              "RelativeToolTip": "fontend.app.web\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-04T09:21:38.554Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ServiceCollectionExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\ServiceCollectionExtensions.cs",
+              "RelativeDocumentMoniker": "fontend.app.web\\ServiceCollectionExtensions.cs",
+              "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\ServiceCollectionExtensions.cs",
+              "RelativeToolTip": "fontend.app.web\\ServiceCollectionExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T09:28:22.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
               "Title": "ErrorViewModel.cs",
               "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Models\\ErrorViewModel.cs",
               "RelativeDocumentMoniker": "fontend.app.web\\Models\\ErrorViewModel.cs",
@@ -366,7 +398,247 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Product_CatService.cs",
+              "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Services\\Repos\\Product_CatService.cs",
+              "RelativeDocumentMoniker": "fontend.app.web\\Services\\Repos\\Product_CatService.cs",
+              "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Services\\Repos\\Product_CatService.cs",
+              "RelativeToolTip": "fontend.app.web\\Services\\Repos\\Product_CatService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-26T14:09:34.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "HuyService.cs",
+              "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Services\\DB\\HuyService.cs",
+              "RelativeDocumentMoniker": "fontend.app.web\\Services\\DB\\HuyService.cs",
+              "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Services\\DB\\HuyService.cs",
+              "RelativeToolTip": "fontend.app.web\\Services\\DB\\HuyService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T15:40:16.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ResultModel.cs",
+              "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\backend.data\\ResultModel.cs",
+              "RelativeDocumentMoniker": "backend.data\\ResultModel.cs",
+              "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\backend.data\\ResultModel.cs",
+              "RelativeToolTip": "backend.data\\ResultModel.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwCIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T15:41:39.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "fontend.app.web\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "fontend.app.web\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-04T09:20:46.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "fontend.app.web\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "fontend.app.web\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-04T09:20:47.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "_Header.cshtml",
+              "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Views\\Shared\\_Header.cshtml",
+              "RelativeDocumentMoniker": "fontend.app.web\\Views\\Shared\\_Header.cshtml",
+              "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Views\\Shared\\_Header.cshtml",
+              "RelativeToolTip": "fontend.app.web\\Views\\Shared\\_Header.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-02T12:52:20.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "backend.data.csproj",
+              "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\backend.data\\backend.data.csproj",
+              "RelativeDocumentMoniker": "backend.data\\backend.data.csproj",
+              "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\backend.data\\backend.data.csproj",
+              "RelativeToolTip": "backend.data\\backend.data.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-21T16:09:33.554Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 20,
+              "Title": "ProductDetail.cshtml",
+              "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Views\\Product\\ProductDetail.cshtml",
+              "RelativeDocumentMoniker": "fontend.app.web\\Views\\Product\\ProductDetail.cshtml",
+              "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Views\\Product\\ProductDetail.cshtml",
+              "RelativeToolTip": "fontend.app.web\\Views\\Product\\ProductDetail.cshtml",
+              "ViewState": "AgIAAIQFAAAAAAAAAAAMwJcFAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-02T11:42:34.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "_ButtonTop.cshtml",
+              "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Views\\Shared\\_ButtonTop.cshtml",
+              "RelativeDocumentMoniker": "fontend.app.web\\Views\\Shared\\_ButtonTop.cshtml",
+              "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Views\\Shared\\_ButtonTop.cshtml",
+              "RelativeToolTip": "fontend.app.web\\Views\\Shared\\_ButtonTop.cshtml",
+              "ViewState": "AgIAACMBAAAAAAAAAAAAADEBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-20T15:56:48.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "fontend.app.web\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "fontend.app.web\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-04T09:20:49.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "fontend.app.web\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "fontend.app.web\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-04T09:20:52.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "fontend.app.web\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "fontend.app.web\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-04T09:20:56.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Product_CatController.cs",
+              "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Controllers\\Product_CatController.cs",
+              "RelativeDocumentMoniker": "fontend.app.web\\Controllers\\Product_CatController.cs",
+              "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Controllers\\Product_CatController.cs",
+              "RelativeToolTip": "fontend.app.web\\Controllers\\Product_CatController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T16:06:01.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "_PagingFE.cshtml",
+              "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Views\\Shared\\_PagingFE.cshtml",
+              "RelativeDocumentMoniker": "fontend.app.web\\Views\\Shared\\_PagingFE.cshtml",
+              "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Views\\Shared\\_PagingFE.cshtml",
+              "RelativeToolTip": "fontend.app.web\\Views\\Shared\\_PagingFE.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-21T16:20:38.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "_Footer.cshtml",
+              "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Views\\Shared\\_Footer.cshtml",
+              "RelativeDocumentMoniker": "fontend.app.web\\Views\\Shared\\_Footer.cshtml",
+              "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Views\\Shared\\_Footer.cshtml",
+              "RelativeToolTip": "fontend.app.web\\Views\\Shared\\_Footer.cshtml",
+              "ViewState": "AgIAAKEAAAAAAAAAAAAmwLQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-02T12:57:46.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "fontend.app.web\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Properties\\launchSettings.json",
+              "RelativeToolTip": "fontend.app.web\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-04T09:32:29.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "bootstrap.bundle.js",
+              "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\backend.app.web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+              "RelativeDocumentMoniker": "backend.app.web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+              "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\backend.app.web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+              "RelativeToolTip": "backend.app.web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+              "ViewState": "AgIAAMwAAAAAAAAAAAAowOwAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-10-04T00:04:50.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Product_CatService_I.cs",
+              "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Services\\Repos\\Product_CatService_I.cs",
+              "RelativeDocumentMoniker": "fontend.app.web\\Services\\Repos\\Product_CatService_I.cs",
+              "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Services\\Repos\\Product_CatService_I.cs",
+              "RelativeToolTip": "fontend.app.web\\Services\\Repos\\Product_CatService_I.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T15:33:05.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Views\\Publication_Cat\\Index.cshtml",
+              "RelativeDocumentMoniker": "fontend.app.web\\Views\\Publication_Cat\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\fontend.app.web\\Views\\Publication_Cat\\Index.cshtml",
+              "RelativeToolTip": "fontend.app.web\\Views\\Publication_Cat\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-20T16:06:55.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\backend.app.web\\Services\\Repos\\ProductService.cs",
+              "RelativeDocumentMoniker": "backend.app.web\\Services\\Repos\\ProductService.cs",
+              "ToolTip": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\backend.app.web\\Services\\Repos\\ProductService.cs",
+              "RelativeToolTip": "backend.app.web\\Services\\Repos\\ProductService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAewB4AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T15:43:27.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
               "Title": "ProductService_I.cs",
               "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\backend.app.web\\Services\\Repos\\ProductService_I.cs",
               "RelativeDocumentMoniker": "backend.app.web\\Services\\Repos\\ProductService_I.cs",
@@ -378,7 +650,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 38,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\backend.app.web\\Views\\Product\\Index.cshtml",
               "RelativeDocumentMoniker": "backend.app.web\\Views\\Product\\Index.cshtml",
@@ -390,7 +662,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 39,
               "Title": "ProductController.cs",
               "DocumentMoniker": "C:\\Users\\Razer\\source\\repos\\Web_DoNoiThat\\backend.app.web\\Controllers\\ProductController.cs",
               "RelativeDocumentMoniker": "backend.app.web\\Controllers\\ProductController.cs",

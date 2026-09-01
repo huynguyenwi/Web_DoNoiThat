@@ -1,0 +1,43 @@
+﻿@if (ViewBag.PagingModel != null)
+{
+    var paging = ViewBag.PagingModel;
+    int totalPages = (int)Math.Ceiling((decimal)paging.totalRow / paging.limit);
+
+    <nav class="pagination">
+        <ul class="page-numbers">
+            @if (paging.offset > 1)
+            {
+                <li>
+                    <a class="prev page-numbers"
+                       href="javascript:void(0)"
+                       onclick="loadNew(@(paging.offset - 1), '@ViewBag.cateid')">Previous</a>
+                </li>
+            }
+
+            @for (int i = 1; i <= totalPages; i++)
+            {
+                if (i == paging.offset)
+                {
+                    <li><span aria-current="page" class="page-numbers current">@i</span></li>
+                }
+                else
+                {
+                    <li>
+                        <a class="page-numbers"
+                           href="javascript:void(0)"
+                           onclick="loadNew(@i, '@ViewBag.cateid')">@i</a>
+                    </li>
+                }
+            }
+
+            @if (paging.offset < totalPages)
+            {
+                <li>
+                    <a class="next page-numbers"
+                       href="javascript:void(0)"
+                       onclick="loadNew(@(paging.offset + 1), '@ViewBag.cateid')">Next</a>
+                </li>
+            }
+        </ul>
+    </nav>
+}

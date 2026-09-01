@@ -1,4 +1,5 @@
-﻿@using core.model
+﻿@using core.Models
+@using core.model
 @using csdl.web.Services
 @inject Product_CatService_I _Product_CatService
 @inject ProductService_I _ProductService
@@ -39,29 +40,9 @@
 									<div class="col-xl-3 col-lg-3 col-md-12 col-12 sidebar left-sidebar md-b-50">
 										<!-- Block Product Categories -->
 										<div class="block block-product-cats">
-											<div class="block-title"><h2>Categories</h2></div>
+											<div class="block-title"><h2>Danh mục</h2></div>
 											<div class="block-content">
 												<div class="product-cats-list">
-													@* <ul>
-														<li class="current">
-															<a href="shop-grid-left.html">Bed & Bath <span class="count">9</span></a>
-														</li>
-														<li>
-															<a href="shop-grid-left.html">Furniture <span class="count">4</span></a>
-														</li>
-														<li>
-															<a href="shop-grid-left.html">Home Décor <span class="count">3</span></a>
-														</li>
-														<li>
-															<a href="shop-grid-left.html">Lighting <span class="count">6</span></a>
-														</li>
-														<li>
-															<a href="shop-grid-left.html">Office <span class="count">2</span></a>
-														</li>
-														<li>
-															<a href="shop-grid-left.html">Outdoor <span class="count">4</span></a>
-														</li>
-													</ul> *@
 													<ul class="list-nav-arrow" id="cateList">
 														<li>
 															<a id="pb_@Guid.Empty"
@@ -77,7 +58,7 @@
 																<li>
 																	<a href="javascript:void(0)"
 																	   class="@(item.categoryId == ViewBag.cateid ? "active" : "")"
-																	   onclick="setActive(this); loadNew(1,'@item.categoryId')">
+																	   onclick="setActive(this); loadNew(1,'@item.categoryId.ToString()')">
                                                                         @item.categoryName
 																		<span class="count">@item.totalProducts</span>
 																	</a>
@@ -133,63 +114,31 @@
 
 										<!-- Block Products -->
 										<div class="block block-products">
-											<div class="block-title"><h2>Feature Product</h2></div>
+											<div class="block-title"><h2>SẢN PHẨM BÁN CHẠY</h2></div>
 											<div class="block-content">
 												<ul class="products-list">
-													<li class="product-item">
-														<a href="shop-details.html" class="product-image">
-															<img src="media/product/6.jpg">
-														</a>
-														<div class="product-content">
-															<h2 class="product-title">
-																<a href="shop-details.html">
-																	Dining Table
-																</a>
-															</h2>
-															<div class="rating small">
-																<div class="star star-5"></div>
+													@for (int i = 0; i < Model.arrProductsHome.Count && i < 3; i++)
+													{
+														<li class="product-item">
+															<a href="~/Product/ProductDetail/@Model.arrProductsHome[i].productId" class="product-image">
+																<img src="@Model.arrProductsHome[i].imgProducts">
+															</a>
+															<div class="product-content">
+																<h2 class="product-title">
+																	<a href="~/Product/ProductDetail/@Model.arrProductsHome[i].productId">
+																		@Model.arrProductsHome[i].name
+																	</a>
+																</h2>
+																<div class="rating small">
+																	<div class="star star-5"></div>
+																</div>
+																<span class="price">
+																	<del aria-hidden="true"><span>@(Model.arrProductsHome[i].virtualPrice?.ToString("#,##0đ"))</span></del>
+																	<ins><span>@(Model.arrProductsHome[i].realPrice?.ToString("#,##0đ"))</span></ins>
+																</span>
 															</div>
-															<span class="price">
-																<del aria-hidden="true"><span>$150.00</span></del>
-																<ins><span>$100.00</span></ins>
-															</span>
-														</div>
-													</li>
-													<li class="product-item">
-														<a href="shop-details.html" class="product-image">
-															<img src="media/product/8.jpg">
-														</a>
-														<div class="product-content">
-															<h2 class="product-title">
-																<a href="shop-details.html">
-																	Spinning Pendant Lamp
-																</a>
-															</h2>
-															<div class="rating small">
-																<div class="star star-0"></div>
-															</div>
-															<span class="price">$120.00</span>
-														</div>
-													</li>
-													<li class="product-item">
-														<a href="shop-details.html" class="product-image">
-															<img src="media/product/9.jpg">
-														</a>
-														<div class="product-content">
-															<h2 class="product-title">
-																<a href="shop-details.html">
-																	Bora Armchair
-																</a>
-															</h2>
-															<div class="rating small">
-																<div class="star star-5"></div>
-															</div>
-															<span class="price">
-																<del aria-hidden="true"><span>$200.00</span></del>
-																<ins><span>$180.00</span></ins>
-															</span>
-														</div>
-													</li>
+														</li>
+													}
 												</ul>
 											</div>
 										</div>
@@ -224,12 +173,12 @@
 
 												</div>
 												<ul class="layout-toggle nav nav-tabs">
-													@* <li class="nav-item">
+													<li class="nav-item">
 														<a class="layout-grid nav-link active" data-toggle="tab" href="shop-grid-left.html#layout-grid" role="tab"><span class="icon-column"><span class="layer first"><span></span><span></span><span></span></span><span class="layer middle"><span></span><span></span><span></span></span><span class="layer last"><span></span><span></span><span></span></span></span></a>
 													</li>
 													<li class="nav-item">
 														<a class="layout-list nav-link" data-toggle="tab" href="shop-grid-left.html#layout-list" role="tab"><span class="icon-column"><span class="layer first"><span></span><span></span></span><span class="layer middle"><span></span><span></span></span><span class="layer last"><span></span><span></span></span></span></a>
-													</li> *@
+													</li>
 
 													@* <a id="view-type_1" class="view-type view-type-grid mr-5 @(comm.GetTabNew() == 1 ? "active" : "")" href="#" onclick="javascript: changeTabNew(1)"></a>
 													<a id="view-type_2" class="view-type view-type-list @(comm.GetTabNew() == 2 ? "active" : "")" href="#" onclick="javascript: changeTabNew(2)"></a> *@
@@ -237,759 +186,14 @@
 											</div>
 										</div>
 
-										<div class="tab-content">
-											<div class="tab-pane fade show active" id="layout-grid" role="tabpanel">
-												<div class="products-list grid">
-													<div class="row">
-														<div class="col-xl-4 col-lg-4 col-md-4 col-sm-6">
-															<div class="products-entry clearfix product-wapper">
-																<div class="products-thumb">
-																	<div class="product-lable">
-																		<div class="hot">Hot</div>
-																	</div>
-																	<div class="product-thumb-hover">
-																		<a href="shop-details.html">
-																			<img width="600" height="600" src="media/product/6.jpg" class="post-image" alt="">
-																			<img width="600" height="600" src="media/product/6-2.jpg" class="hover-image back" alt="">
-																		</a>
-																	</div>
-																	<div class="product-button">
-																		<div class="btn-add-to-cart" data-title="Add to cart">
-																			<a rel="nofollow" href="shop-grid-left.html#" class="product-btn button">Add to cart</a>
-																		</div>
-																		<div class="btn-wishlist" data-title="Wishlist">
-																			<button class="product-btn">Add to wishlist</button>
-																		</div>
-																		<div class="btn-compare" data-title="Compare">
-																			<button class="product-btn">Compare</button>
-																		</div>
-																		<span class="product-quickview" data-title="Quick View">
-																			<a href="shop-grid-left.html#" class="quickview quickview-button">Quick View <i class="icon-search"></i></a>
-																		</span>
-																	</div>
-																</div>
-																<div class="products-content">
-																	<div class="contents text-center">
-																		<h3 class="product-title"><a href="shop-details.html">Dining Table</a></h3>
-																		<span class="price">$150.00</span>
-																	</div>
-																</div>
-															</div>
-														</div>
-														<div class="col-xl-4 col-lg-4 col-md-4 col-sm-6">
-															<div class="products-entry clearfix product-wapper">
-																<div class="products-thumb">
-																	<div class="product-lable">
-																		<div class="onsale">-33%</div>
-																	</div>
-																	<div class="product-thumb-hover">
-																		<a href="shop-details.html">
-																			<img width="600" height="600" src="media/product/4.jpg" class="post-image" alt="">
-																			<img width="600" height="600" src="media/product/4-2.jpg" class="hover-image back" alt="">
-																		</a>
-																	</div>
-																	<div class="product-button">
-																		<div class="btn-add-to-cart" data-title="Add to cart">
-																			<a rel="nofollow" href="shop-grid-left.html#" class="product-btn button">Add to cart</a>
-																		</div>
-																		<div class="btn-wishlist" data-title="Wishlist">
-																			<button class="product-btn">Add to wishlist</button>
-																		</div>
-																		<div class="btn-compare" data-title="Compare">
-																			<button class="product-btn">Compare</button>
-																		</div>
-																		<span class="product-quickview" data-title="Quick View">
-																			<a href="shop-grid-left.html#" class="quickview quickview-button">Quick View <i class="icon-search"></i></a>
-																		</span>
-																	</div>
-																</div>
-																<div class="products-content">
-																	<div class="contents text-center">
-																		<h3 class="product-title"><a href="shop-details.html">Pillar Dining Table Round</a></h3>
-																		<span class="price">
-																			<del aria-hidden="true"><span>$150.00</span></del>
-																			<ins><span>$100.00</span></ins>
-																		</span>
-																	</div>
-																</div>
-															</div>
-														</div>
-														<div class="col-xl-4 col-lg-4 col-md-4 col-sm-6">
-															<div class="products-entry clearfix product-wapper">
-																<div class="products-thumb">
-																	<div class="product-thumb-hover">
-																		<a href="shop-details.html">
-																			<img width="600" height="600" src="media/product/7.jpg" class="post-image" alt="">
-																			<img width="600" height="600" src="media/product/7-2.jpg" class="hover-image back" alt="">
-																		</a>
-																	</div>
-																	<div class="product-button">
-																		<div class="btn-add-to-cart" data-title="Add to cart">
-																			<a rel="nofollow" href="shop-grid-left.html#" class="product-btn button">Add to cart</a>
-																		</div>
-																		<div class="btn-wishlist" data-title="Wishlist">
-																			<button class="product-btn">Add to wishlist</button>
-																		</div>
-																		<div class="btn-compare" data-title="Compare">
-																			<button class="product-btn">Compare</button>
-																		</div>
-																		<span class="product-quickview" data-title="Quick View">
-																			<a href="shop-grid-left.html#" class="quickview quickview-button">Quick View <i class="icon-search"></i></a>
-																		</span>
-																	</div>
-																</div>
-																<div class="products-content">
-																	<div class="contents text-center">
-																		<h3 class="product-title"><a href="shop-details.html">Mags Sofa 2.5 Seater</a></h3>
-																		<span class="price">$150.00</span>
-																	</div>
-																</div>
-															</div>
-														</div>
-														<div class="col-xl-4 col-lg-4 col-md-4 col-sm-6">
-															<div class="products-entry clearfix product-wapper">
-																<div class="products-thumb">
-																	<div class="product-lable">
-																		<div class="onsale">-33%</div>
-																		<div class="hot">Hot</div>
-																	</div>
-																	<div class="product-thumb-hover">
-																		<a href="shop-details.html">
-																			<img width="600" height="600" src="media/product/8.jpg" class="post-image" alt="">
-																			<img width="600" height="600" src="media/product/8-2.jpg" class="hover-image back" alt="">
-																		</a>
-																	</div>
-																	<div class="product-button">
-																		<div class="btn-add-to-cart" data-title="Add to cart">
-																			<a rel="nofollow" href="shop-grid-left.html#" class="product-btn button">Add to cart</a>
-																		</div>
-																		<div class="btn-wishlist" data-title="Wishlist">
-																			<button class="product-btn">Add to wishlist</button>
-																		</div>
-																		<div class="btn-compare" data-title="Compare">
-																			<button class="product-btn">Compare</button>
-																		</div>
-																		<span class="product-quickview" data-title="Quick View">
-																			<a href="shop-grid-left.html#" class="quickview quickview-button">Quick View <i class="icon-search"></i></a>
-																		</span>
-																	</div>
-																</div>
-																<div class="products-content">
-																	<div class="contents text-center">
-																		<h3 class="product-title"><a href="shop-details.html">Spinning pendant lamp</a></h3>
-																		<span class="price">
-																			<del aria-hidden="true"><span>$150.00</span></del>
-																			<ins><span>$100.00</span></ins>
-																		</span>
-																	</div>
-																</div>
-															</div>
-														</div>
-														<div class="col-xl-4 col-lg-4 col-md-4 col-sm-6">
-															<div class="products-entry clearfix product-wapper">
-																<div class="products-thumb">
-																	<div class="product-lable">
-																		<div class="onsale">-23%</div>
-																		<div class="hot">Hot</div>
-																	</div>
-																	<div class="product-thumb-hover">
-																		<a href="shop-details.html">
-																			<img width="600" height="600" src="media/product/9.jpg" class="post-image" alt="">
-																			<img width="600" height="600" src="media/product/9-2.jpg" class="hover-image back" alt="">
-																		</a>
-																	</div>
-																	<div class="product-button">
-																		<div class="btn-add-to-cart" data-title="Add to cart">
-																			<a rel="nofollow" href="shop-grid-left.html#" class="product-btn button">Add to cart</a>
-																		</div>
-																		<div class="btn-wishlist" data-title="Wishlist">
-																			<button class="product-btn">Add to wishlist</button>
-																		</div>
-																		<div class="btn-compare" data-title="Compare">
-																			<button class="product-btn">Compare</button>
-																		</div>
-																		<span class="product-quickview" data-title="Quick View">
-																			<a href="shop-grid-left.html#" class="quickview quickview-button">Quick View <i class="icon-search"></i></a>
-																		</span>
-																	</div>
-																</div>
-																<div class="products-content">
-																	<div class="contents text-center">
-																		<h3 class="product-title"><a href="shop-details.html">Bora Armchair</a></h3>
-																		<span class="price">
-																			<del aria-hidden="true"><span>$100.00</span></del>
-																			<ins><span>$90.00</span></ins>
-																		</span>
-																	</div>
-																</div>
-															</div>
-														</div>
-														<div class="col-xl-4 col-lg-4 col-md-4 col-sm-6">
-															<div class="products-entry clearfix product-wapper">
-																<div class="products-thumb">
-																	<div class="product-lable">
-																		<div class="onsale">-37%</div>
-																		<div class="hot">Hot</div>
-																	</div>
-																	<div class="product-thumb-hover">
-																		<a href="shop-details.html">
-																			<img width="600" height="600" src="media/product/10.jpg" class="post-image" alt="">
-																			<img width="600" height="600" src="media/product/10-2.jpg" class="hover-image back" alt="">
-																		</a>
-																	</div>
-																	<div class="product-button">
-																		<div class="btn-add-to-cart" data-title="Add to cart">
-																			<a rel="nofollow" href="shop-grid-left.html#" class="product-btn button">Add to cart</a>
-																		</div>
-																		<div class="btn-wishlist" data-title="Wishlist">
-																			<button class="product-btn">Add to wishlist</button>
-																		</div>
-																		<div class="btn-compare" data-title="Compare">
-																			<button class="product-btn">Compare</button>
-																		</div>
-																		<span class="product-quickview" data-title="Quick View">
-																			<a href="shop-grid-left.html#" class="quickview quickview-button">Quick View <i class="icon-search"></i></a>
-																		</span>
-																	</div>
-																</div>
-																<div class="products-content">
-																	<div class="contents text-center">
-																		<h3 class="product-title"><a href="shop-details.html">Panton Dining Table</a></h3>
-																		<span class="price">
-																			<del aria-hidden="true"><span>$79.00</span></del>
-																			<ins><span>$50.00</span></ins>
-																		</span>
-																	</div>
-																</div>
-															</div>
-														</div>
-														<div class="col-xl-4 col-lg-4 col-md-4 col-sm-6">
-															<div class="products-entry clearfix product-wapper">
-																<div class="products-thumb">
-																	<div class="product-thumb-hover">
-																		<a href="shop-details.html">
-																			<img width="600" height="600" src="media/product/11.jpg" class="post-image" alt="">
-																			<img width="600" height="600" src="media/product/11-2.jpg" class="hover-image back" alt="">
-																		</a>
-																	</div>
-																	<div class="product-button">
-																		<div class="btn-add-to-cart" data-title="Add to cart">
-																			<a rel="nofollow" href="shop-grid-left.html#" class="product-btn button">Add to cart</a>
-																		</div>
-																		<div class="btn-wishlist" data-title="Wishlist">
-																			<button class="product-btn">Add to wishlist</button>
-																		</div>
-																		<div class="btn-compare" data-title="Compare">
-																			<button class="product-btn">Compare</button>
-																		</div>
-																		<span class="product-quickview" data-title="Quick View">
-																			<a href="shop-grid-left.html#" class="quickview quickview-button">Quick View <i class="icon-search"></i></a>
-																		</span>
-																	</div>
-																</div>
-																<div class="products-content">
-																	<div class="contents text-center">
-																		<h3 class="product-title"><a href="shop-details.html">Kittchen Table</a></h3>
-																		<span class="price">$120.00</span>
-																	</div>
-																</div>
-															</div>
-														</div>
-														<div class="col-xl-4 col-lg-4 col-md-4 col-sm-6">
-															<div class="products-entry clearfix product-wapper">
-																<div class="products-thumb">
-																	<div class="product-lable">
-																		<div class="onsale">-10%</div>
-																		<div class="hot">Hot</div>
-																	</div>
-																	<div class="product-thumb-hover">
-																		<a href="shop-details.html">
-																			<img width="600" height="600" src="media/product/12.jpg" class="post-image" alt="">
-																			<img width="600" height="600" src="media/product/12-2.jpg" class="hover-image back" alt="">
-																		</a>
-																	</div>
-																	<div class="product-button">
-																		<div class="btn-add-to-cart" data-title="Add to cart">
-																			<a rel="nofollow" href="shop-grid-left.html#" class="product-btn button">Add to cart</a>
-																		</div>
-																		<div class="btn-wishlist" data-title="Wishlist">
-																			<button class="product-btn">Add to wishlist</button>
-																		</div>
-																		<div class="btn-compare" data-title="Compare">
-																			<button class="product-btn">Compare</button>
-																		</div>
-																		<span class="product-quickview" data-title="Quick View">
-																			<a href="shop-grid-left.html#" class="quickview quickview-button">Quick View <i class="icon-search"></i></a>
-																		</span>
-																	</div>
-																</div>
-																<div class="products-content">
-																	<div class="contents text-center">
-																		<h3 class="product-title"><a href="shop-details.html">Mundo Sofa With Cushion</a></h3>
-																		<span class="price">
-																			<del aria-hidden="true"><span>$200.00</span></del>
-																			<ins><span>$180.00</span></ins>
-																		</span>
-																	</div>
-																</div>
-															</div>
-														</div>
-														<div class="col-xl-4 col-lg-4 col-md-4 col-sm-6">
-															<div class="products-entry clearfix product-wapper">
-																<div class="products-thumb">
-																	<div class="product-lable">
-																		<div class="hot">Hot</div>
-																	</div>
-																	<div class="product-thumb-hover">
-																		<a href="shop-details.html">
-																			<img width="600" height="600" src="media/product/5.jpg" class="post-image" alt="">
-																			<img width="600" height="600" src="media/product/5-2.jpg" class="hover-image back" alt="">
-																		</a>
-																	</div>
-																	<div class="product-button">
-																		<div class="btn-add-to-cart" data-title="Add to cart">
-																			<a rel="nofollow" href="shop-grid-left.html#" class="product-btn button">Add to cart</a>
-																		</div>
-																		<div class="btn-wishlist" data-title="Wishlist">
-																			<button class="product-btn">Add to wishlist</button>
-																		</div>
-																		<div class="btn-compare" data-title="Compare">
-																			<button class="product-btn">Compare</button>
-																		</div>
-																		<span class="product-quickview" data-title="Quick View">
-																			<a href="shop-grid-left.html#" class="quickview quickview-button">Quick View <i class="icon-search"></i></a>
-																		</span>
-																	</div>
-																</div>
-																<div class="products-content">
-																	<div class="contents text-center">
-																		<h3 class="product-title"><a href="shop-details.html">Amp Pendant Light Large</a></h3>
-																		<span class="price">$140.00</span>
-																	</div>
-																</div>
-															</div>
-														</div>
-													</div>
-												</div>
-											</div>
-											<div class="tab-pane fade" id="layout-list" role="tabpanel">
-												<div class="products-list list">
-													<div class="products-entry clearfix product-wapper">
-														<div class="row">
-															<div class="col-md-4">
-																<div class="products-thumb">
-																	<div class="product-lable">
-																		<div class="hot">Hot</div>
-																	</div>
-																	<div class="product-thumb-hover">
-																		<a href="shop-details.html">
-																			<img width="600" height="600" src="media/product/6.jpg" class="post-image" alt="">
-																			<img width="600" height="600" src="media/product/6-2.jpg" class="hover-image back" alt="">
-																		</a>
-																	</div>
-																	<span class="product-quickview" data-title="Quick View">
-																		<a href="shop-grid-left.html#" class="quickview quickview-button">Quick View <i class="icon-search"></i></a>
-																	</span>
-																</div>
-															</div>
-															<div class="col-md-8">
-																<div class="products-content">
-																	<h3 class="product-title"><a href="shop-details.html">Dining Table</a></h3>
-																	<span class="price">$150.00</span>
-																	<div class="rating">
-																		<div class="star star-5"></div>
-																		<div class="review-count">
-																			(1<span> review</span>)
-																		</div>
-																	</div>
-																	<div class="product-button">
-																		<div class="btn-add-to-cart" data-title="Add to cart">
-																			<a rel="nofollow" href="shop-grid-left.html#" class="product-btn button">Add to cart</a>
-																		</div>
-																		<div class="btn-wishlist" data-title="Wishlist">
-																			<button class="product-btn">Add to wishlist</button>
-																		</div>
-																		<div class="btn-compare" data-title="Compare">
-																			<button class="product-btn">Compare</button>
-																		</div>
-																	</div>
-																	<div class="product-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis…</div>
-																</div>
-															</div>
-														</div>
-													</div>
-													<div class="products-entry clearfix product-wapper">
-														<div class="row">
-															<div class="col-md-4">
-																<div class="products-thumb">
-																	<div class="product-lable">
-																		<div class="hot">Hot</div>
-																	</div>
-																	<div class="product-thumb-hover">
-																		<a href="shop-details.html">
-																			<img width="600" height="600" src="media/product/4.jpg" class="post-image" alt="">
-																			<img width="600" height="600" src="media/product/4-2.jpg" class="hover-image back" alt="">
-																		</a>
-																	</div>
-																	<span class="product-quickview" data-title="Quick View">
-																		<a href="shop-grid-left.html#" class="quickview quickview-button">Quick View <i class="icon-search"></i></a>
-																	</span>
-																</div>
-															</div>
-															<div class="col-md-8">
-																<div class="products-content">
-																	<h3 class="product-title"><a href="shop-details.html">Pillar Dining Table Round</a></h3>
-																	<span class="price">
-																		<del aria-hidden="true"><span>$150.00</span></del>
-																		<ins><span>$100.00</span></ins>
-																	</span>
-																	<div class="rating">
-																		<div class="star star-0"></div>
-																		<div class="review-count">
-																			(0<span> review</span>)
-																		</div>
-																	</div>
-																	<div class="product-button">
-																		<div class="btn-add-to-cart" data-title="Add to cart">
-																			<a rel="nofollow" href="shop-grid-left.html#" class="product-btn button">Add to cart</a>
-																		</div>
-																		<div class="btn-wishlist" data-title="Wishlist">
-																			<button class="product-btn">Add to wishlist</button>
-																		</div>
-																		<div class="btn-compare" data-title="Compare">
-																			<button class="product-btn">Compare</button>
-																		</div>
-																	</div>
-																	<div class="product-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis…</div>
-																</div>
-															</div>
-														</div>
-													</div>
-													<div class="products-entry clearfix product-wapper">
-														<div class="row">
-															<div class="col-md-4">
-																<div class="products-thumb">
-																	<div class="product-lable">
-																		<div class="hot">Hot</div>
-																	</div>
-																	<div class="product-thumb-hover">
-																		<a href="shop-details.html">
-																			<img width="600" height="600" src="media/product/7.jpg" class="post-image" alt="">
-																			<img width="600" height="600" src="media/product/7-2.jpg" class="hover-image back" alt="">
-																		</a>
-																	</div>
-																	<span class="product-quickview" data-title="Quick View">
-																		<a href="shop-grid-left.html#" class="quickview quickview-button">Quick View <i class="icon-search"></i></a>
-																	</span>
-																</div>
-															</div>
-															<div class="col-md-8">
-																<div class="products-content">
-																	<h3 class="product-title"><a href="shop-details.html">Mags Sofa 2.5 Seater</a></h3>
-																	<span class="price">$150.00</span>
-																	<div class="rating">
-																		<div class="star star-4"></div>
-																		<div class="review-count">
-																			(1<span> review</span>)
-																		</div>
-																	</div>
-																	<div class="product-button">
-																		<div class="btn-add-to-cart" data-title="Add to cart">
-																			<a rel="nofollow" href="shop-grid-left.html#" class="product-btn button">Add to cart</a>
-																		</div>
-																		<div class="btn-wishlist" data-title="Wishlist">
-																			<button class="product-btn">Add to wishlist</button>
-																		</div>
-																		<div class="btn-compare" data-title="Compare">
-																			<button class="product-btn">Compare</button>
-																		</div>
-																	</div>
-																	<div class="product-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis…</div>
-																</div>
-															</div>
-														</div>
-													</div>
-													<div class="products-entry clearfix product-wapper">
-														<div class="row">
-															<div class="col-md-4">
-																<div class="products-thumb">
-																	<div class="product-lable">
-																		<div class="hot">Hot</div>
-																	</div>
-																	<div class="product-thumb-hover">
-																		<a href="shop-details.html">
-																			<img width="600" height="600" src="media/product/8.jpg" class="post-image" alt="">
-																			<img width="600" height="600" src="media/product/8-2.jpg" class="hover-image back" alt="">
-																		</a>
-																	</div>
-																	<span class="product-quickview" data-title="Quick View">
-																		<a href="shop-grid-left.html#" class="quickview quickview-button">Quick View <i class="icon-search"></i></a>
-																	</span>
-																</div>
-															</div>
-															<div class="col-md-8">
-																<div class="products-content">
-																	<h3 class="product-title"><a href="shop-details.html">Spinning pendant lamp</a></h3>
-																	<span class="price">
-																		<del aria-hidden="true"><span>$120.00</span></del>
-																		<ins><span>$100.00</span></ins>
-																	</span>
-																	<div class="rating">
-																		<div class="star star-0"></div>
-																		<div class="review-count">
-																			(0<span> review</span>)
-																		</div>
-																	</div>
-																	<div class="product-button">
-																		<div class="btn-add-to-cart" data-title="Add to cart">
-																			<a rel="nofollow" href="shop-grid-left.html#" class="product-btn button">Add to cart</a>
-																		</div>
-																		<div class="btn-wishlist" data-title="Wishlist">
-																			<button class="product-btn">Add to wishlist</button>
-																		</div>
-																		<div class="btn-compare" data-title="Compare">
-																			<button class="product-btn">Compare</button>
-																		</div>
-																	</div>
-																	<div class="product-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis…</div>
-																</div>
-															</div>
-														</div>
-													</div>
-													<div class="products-entry clearfix product-wapper">
-														<div class="row">
-															<div class="col-md-4">
-																<div class="products-thumb">
-																	<div class="product-lable">
-																		<div class="hot">Hot</div>
-																	</div>
-																	<div class="product-thumb-hover">
-																		<a href="shop-details.html">
-																			<img width="600" height="600" src="media/product/9.jpg" class="post-image" alt="">
-																			<img width="600" height="600" src="media/product/9-2.jpg" class="hover-image back" alt="">
-																		</a>
-																	</div>
-																	<span class="product-quickview" data-title="Quick View">
-																		<a href="shop-grid-left.html#" class="quickview quickview-button">Quick View <i class="icon-search"></i></a>
-																	</span>
-																</div>
-															</div>
-															<div class="col-md-8">
-																<div class="products-content">
-																	<h3 class="product-title"><a href="shop-details.html">Bora Armchair</a></h3>
-																	<span class="price">
-																		<del aria-hidden="true"><span>$100.00</span></del>
-																		<ins><span>$90.00</span></ins>
-																	</span>
-																	<div class="rating">
-																		<div class="star star-5"></div>
-																		<div class="review-count">
-																			(3<span> review</span>)
-																		</div>
-																	</div>
-																	<div class="product-button">
-																		<div class="btn-add-to-cart" data-title="Add to cart">
-																			<a rel="nofollow" href="shop-grid-left.html#" class="product-btn button">Add to cart</a>
-																		</div>
-																		<div class="btn-wishlist" data-title="Wishlist">
-																			<button class="product-btn">Add to wishlist</button>
-																		</div>
-																		<div class="btn-compare" data-title="Compare">
-																			<button class="product-btn">Compare</button>
-																		</div>
-																	</div>
-																	<div class="product-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis…</div>
-																</div>
-															</div>
-														</div>
-													</div>
-													<div class="products-entry clearfix product-wapper">
-														<div class="row">
-															<div class="col-md-4">
-																<div class="products-thumb">
-																	<div class="product-lable">
-																		<div class="hot">Hot</div>
-																	</div>
-																	<div class="product-thumb-hover">
-																		<a href="shop-details.html">
-																			<img width="600" height="600" src="media/product/10.jpg" class="post-image" alt="">
-																			<img width="600" height="600" src="media/product/10-2.jpg" class="hover-image back" alt="">
-																		</a>
-																	</div>
-																	<span class="product-quickview" data-title="Quick View">
-																		<a href="shop-grid-left.html#" class="quickview quickview-button">Quick View <i class="icon-search"></i></a>
-																	</span>
-																</div>
-															</div>
-															<div class="col-md-8">
-																<div class="products-content">
-																	<h3 class="product-title"><a href="shop-details.html">Panton Dining Table</a></h3>
-																	<span class="price">
-																		<del aria-hidden="true"><span>$79.00</span></del>
-																		<ins><span>$50.00</span></ins>
-																	</span>
-																	<div class="rating">
-																		<div class="star star-5"></div>
-																		<div class="review-count">
-																			(2<span> review</span>)
-																		</div>
-																	</div>
-																	<div class="product-button">
-																		<div class="btn-add-to-cart" data-title="Add to cart">
-																			<a rel="nofollow" href="shop-grid-left.html#" class="product-btn button">Add to cart</a>
-																		</div>
-																		<div class="btn-wishlist" data-title="Wishlist">
-																			<button class="product-btn">Add to wishlist</button>
-																		</div>
-																		<div class="btn-compare" data-title="Compare">
-																			<button class="product-btn">Compare</button>
-																		</div>
-																	</div>
-																	<div class="product-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis…</div>
-																</div>
-															</div>
-														</div>
-													</div>
-													<div class="products-entry clearfix product-wapper">
-														<div class="row">
-															<div class="col-md-4">
-																<div class="products-thumb">
-																	<div class="product-lable">
-																		<div class="hot">Hot</div>
-																	</div>
-																	<div class="product-thumb-hover">
-																		<a href="shop-details.html">
-																			<img width="600" height="600" src="media/product/11.jpg" class="post-image" alt="">
-																			<img width="600" height="600" src="media/product/11-2.jpg" class="hover-image back" alt="">
-																		</a>
-																	</div>
-																	<span class="product-quickview" data-title="Quick View">
-																		<a href="shop-grid-left.html#" class="quickview quickview-button">Quick View <i class="icon-search"></i></a>
-																	</span>
-																</div>
-															</div>
-															<div class="col-md-8">
-																<div class="products-content">
-																	<h3 class="product-title"><a href="shop-details.html">Kittchen Table</a></h3>
-																	<span class="price">$120.00</span>
-																	<div class="rating">
-																		<div class="star star-4"></div>
-																		<div class="review-count">
-																			(1<span> review</span>)
-																		</div>
-																	</div>
-																	<div class="product-button">
-																		<div class="btn-add-to-cart" data-title="Add to cart">
-																			<a rel="nofollow" href="shop-grid-left.html#" class="product-btn button">Add to cart</a>
-																		</div>
-																		<div class="btn-wishlist" data-title="Wishlist">
-																			<button class="product-btn">Add to wishlist</button>
-																		</div>
-																		<div class="btn-compare" data-title="Compare">
-																			<button class="product-btn">Compare</button>
-																		</div>
-																	</div>
-																	<div class="product-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis…</div>
-																</div>
-															</div>
-														</div>
-													</div>
-													<div class="products-entry clearfix product-wapper">
-														<div class="row">
-															<div class="col-md-4">
-																<div class="products-thumb">
-																	<div class="product-lable">
-																		<div class="hot">Hot</div>
-																	</div>
-																	<div class="product-thumb-hover">
-																		<a href="shop-details.html">
-																			<img width="600" height="600" src="media/product/12.jpg" class="post-image" alt="">
-																			<img width="600" height="600" src="media/product/12-2.jpg" class="hover-image back" alt="">
-																		</a>
-																	</div>
-																	<span class="product-quickview" data-title="Quick View">
-																		<a href="shop-grid-left.html#" class="quickview quickview-button">Quick View <i class="icon-search"></i></a>
-																	</span>
-																</div>
-															</div>
-															<div class="col-md-8">
-																<div class="products-content">
-																	<h3 class="product-title"><a href="shop-details.html">Mundo Sofa With Cushion</a></h3>
-																	<span class="price">
-																		<del aria-hidden="true"><span>$200.00</span></del>
-																		<ins><span>$180.00</span></ins>
-																	</span>
-																	<div class="rating">
-																		<div class="star star-5"></div>
-																		<div class="review-count">
-																			(4<span> review</span>)
-																		</div>
-																	</div>
-																	<div class="product-button">
-																		<div class="btn-add-to-cart" data-title="Add to cart">
-																			<a rel="nofollow" href="shop-grid-left.html#" class="product-btn button">Add to cart</a>
-																		</div>
-																		<div class="btn-wishlist" data-title="Wishlist">
-																			<button class="product-btn">Add to wishlist</button>
-																		</div>
-																		<div class="btn-compare" data-title="Compare">
-																			<button class="product-btn">Compare</button>
-																		</div>
-																	</div>
-																	<div class="product-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis…</div>
-																</div>
-															</div>
-														</div>
-													</div>
-													<div class="products-entry clearfix product-wapper">
-														<div class="row">
-															<div class="col-md-4">
-																<div class="products-thumb">
-																	<div class="product-lable">
-																		<div class="hot">Hot</div>
-																	</div>
-																	<div class="product-thumb-hover">
-																		<a href="shop-details.html">
-																			<img width="600" height="600" src="media/product/5.jpg" class="post-image" alt="">
-																			<img width="600" height="600" src="media/product/5-2.jpg" class="hover-image back" alt="">
-																		</a>
-																	</div>
-																	<span class="product-quickview" data-title="Quick View">
-																		<a href="shop-grid-left.html#" class="quickview quickview-button">Quick View <i class="icon-search"></i></a>
-																	</span>
-																</div>
-															</div>
-															<div class="col-md-8">
-																<div class="products-content">
-																	<h3 class="product-title"><a href="shop-details.html">Amp Pendant Light Large</a></h3>
-																	<span class="price">$140.00</span>
-																	<div class="rating">
-																		<div class="star star-5"></div>
-																		<div class="review-count">
-																			(1<span> review</span>)
-																		</div>
-																	</div>
-																	<div class="product-button">
-																		<div class="btn-add-to-cart" data-title="Add to cart">
-																			<a rel="nofollow" href="shop-grid-left.html#" class="product-btn button">Add to cart</a>
-																		</div>
-																		<div class="btn-wishlist" data-title="Wishlist">
-																			<button class="product-btn">Add to wishlist</button>
-																		</div>
-																		<div class="btn-compare" data-title="Compare">
-																			<button class="product-btn">Compare</button>
-																		</div>
-																	</div>
-																	<div class="product-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis…</div>
-																</div>
-															</div>
-														</div>
-													</div>
-												</div>
+										<div class="tab-content" id="div_Result_Product">
+											@await Html.PartialAsync("~/Views/Product/ListProducts.cshtml", Model)
 											</div>
 										</div>
 
-										<nav class="pagination">
+							
+
+								@* 		<nav class="pagination">
 											<ul class="page-numbers">
 												<li><a class="prev page-numbers" href="shop-grid-left.html#">Previous</a></li>
 												<li><span aria-current="page" class="page-numbers current">1</span></li>
@@ -997,7 +201,7 @@
 												<li><a class="page-numbers" href="shop-grid-left.html#">3</a></li>
 												<li><a class="next page-numbers" href="shop-grid-left.html#">Next</a></li>
 											</ul>
-										</nav>
+										</nav> *@
 									</div>
 								</div>
 							</div>
@@ -1007,112 +211,8 @@
 			</div><!-- #main-content -->
 		</div>
 
-		@* <footer id="site-footer" class="site-footer background">
-			<div class="footer">
-				<div class="section-padding">
-					<div class="section-container">
-						<div class="block-widget-wrap">
-							<div class="row">
-								<div class="col-lg-3 col-md-6">
-									<div class="block block-menu m-b-20">
-										<h2 class="block-title">Contact Us</h2>
-										<div class="block-content">
-											<ul>
-												<li>
-													<a href="page-contact.html">616.774.0561</a>
-												</li>
-												<li>
-													<a href="page-contact.html">866.453.4748</a>
-												</li>
-												<li>
-													<a href="page-contact.html">HR Fax: 810.222.5439</a>
-												</li>
-												<li>
-													<a href="page-contact.html">sales@ruperfurniture.com</a>
-												</li>
-											</ul>
-										</div>
-									</div>
-
-									<div class="block block-social">
-										<ul class="social-link">
-											<li><a href="shop-grid-left.html#"><i class="fa fa-twitter"></i></a></li>
-											<li><a href="shop-grid-left.html#"><i class="fa fa-instagram"></i></a></li>
-											<li><a href="shop-grid-left.html#"><i class="fa fa-dribbble"></i></a></li>
-											<li><a href="shop-grid-left.html#"><i class="fa fa-behance"></i></a></li>
-										</ul>
-									</div>
-								</div>
-								<div class="col-lg-3 col-md-6">
-									<div class="block block-menu">
-										<h2 class="block-title">Showroom</h2>
-										<div class="block-content">
-											<p>1000 84th Street SW , Byron Center, MI 49315</p>
-											<p>AmericasMart Bldg. #1</p>
-											<p>Suite 5C-1, Atlanta, GA 30303</p>
-										</div>
-									</div>
-								</div>
-								<div class="col-lg-3 col-md-6">
-									<div class="block block-menu">
-										<h2 class="block-title">Services</h2>
-										<div class="block-content">
-											<ul>
-												<li>
-													<a href="page-about.html">Sale</a>
-												</li>
-												<li>
-													<a href="page-about.html">Quick Ship</a>
-												</li>
-												<li>
-													<a href="page-about.html">New Designs</a>
-												</li>
-												<li>
-													<a href="page-about.html">Accidental Fabric Protection</a>
-												</li>
-												<li>
-													<a href="page-about.html">Furniture Care</a>
-												</li>
-												<li>
-													<a href="page-about.html">Gift Cards</a>
-												</li>
-											</ul>
-										</div>
-									</div>
-								</div>
-								<div class="col-lg-3 col-md-6">
-									<div class="block block-newsletter">
-										<h2 class="block-title">Newsletter</h2>
-										<div class="block-content">
-											<div class="newsletter-text">Enter your email below to be the first to know about new collections and product launches.</div>
-											<form action="shop-grid-left.html" method="post" class="newsletter-form">
-												<input type="email" class="bg-white" name="your-email" value="" size="40" placeholder="Email address">
-												<span class="btn-submit">
-													<input type="submit" value="Subscribe">
-												</span>
-											</form>
-										</div>
-									</div>
-									<div class="block block-image">
-										<img width="309" height="32" src="media/payments.png" alt="">
-									</div>
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-			<div class="footer-bottom">
-				<div class="section-padding">
-					<div class="section-container">
-						<div class="block-widget-wrap">
-							<p class="copyright text-center">Copyright © 2022. All Right Reserved</p>
-						</div>
-					</div>
-				</div>
-			</div>
-		</footer> *@
-	</div>
+		
+	
 
 	<!-- Back Top button -->
 	<div class="back-top button-show">
@@ -1418,13 +518,6 @@
 		</div>
 	</div>
 
-	<!-- Page Loader -->
-	<div class="page-preloader">
-		<div class="loader">
-			<div></div>
-			<div></div>
-		</div>
-	</div>
 
 
 </body>
@@ -1439,41 +532,52 @@
 				}
 			});
 		});
-		function loadNew(start,cateid){
-			var result= validateSearch($("#txtSearchNew").val());
-			if(!result) return;
-			var url="?start="+start+"&length="+$("#new_show").val()+"&orderby="+$("#new_order_by").val();
-			url+= "&search=" + encodeURIComponent($("#txtSearchNew").val());
-			if(cateid)
-				url+="&cateid="+cateid;
+		// function loadNew(start, cateid) {
+		// 	var url = "?start=" + start
+		// 			+ "&orderby=" + $("#new_order_by").val();
+
+		// 	if (cateid)
+		// 		url += "&cateid=" + cateid;
+		// 	else
+		// 		url += "&cateid=@ViewBag.cateid";
+
+		// 	$.ajax({
+		// 		url: "/product/get-list" + url,
+		// 		success: function (resp) {
+		// 			window.history.pushState(null, null, "/Product/List" + url);
+		// 			$('#div_Result_Product').html(resp);
+		// 		}
+		// 	});
+
+
+
+		function loadNew(start, cateid) {
+			var url = "?start=" + start
+				+ "&orderby=" + $("#new_order_by").val();
+
+			if (cateid)
+				url += "&cateid=" + cateid;
 			else
-			{
-				var zzz = getParamsFromUrl('cateid');
-				if(zzz)
-				{
-					url+= "&cateid=" + zzz;
-				}
-				else url+="&cateid=@ViewBag.cateid";
-			}
+				url += "&cateid=@ViewBag.cateid";
 
 			$.ajax({
-				url: "/product/get-list"+ url,
-				async: false,
-				complete: function () {
-				},
+				url: "/product/get-list" + url, 
 				success: function (resp) {
-					window.history.pushState(null, null, "/product"+ url);
-					$('#div_Resut_Search_News').html(resp);
-				},
-				error: function (e) {
+					$('#div_Result_Product').html(resp);
+
+					window.history.pushState(null, null, "/Product/List" + url);
 				}
 			});
 		}
+
+
 
 		function setActive(element) {
 			document.querySelectorAll('#cateList a').forEach(a => a.classList.remove('active'));
 			element.classList.add('active');
 		}
+
+	
 	</script>
 }									
 
